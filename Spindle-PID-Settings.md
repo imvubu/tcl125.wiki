@@ -28,7 +28,9 @@ D
 
 --
 
-| Gear        | P           | I              | D            |
-| :---        |    :----:   |         :----: |          ---: |
-| Header      | Title       | Here's this   |
-| Paragraph   | Text        | And more      |
+| Gear        | RPM            | P              | I            | D  |
+| :---        |    :----:   |         :----: |          :----: |          ---: |
+| 1      | Title       | Here's this   |  | Here's this   |  | Here's this   |
+| 2   | Text        | And more      |  | Here's this   |  | Here's this   |
+| 3      | Title       | Here's this   |  | Here's this   |  | Here's this   |
+| 4     | Title       | Here's this   |  | Here's this   |  | Here's this   |
