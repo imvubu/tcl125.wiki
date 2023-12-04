@@ -28,7 +28,7 @@ D
 
 --
 
-| Syntax      | Description | Test Text     |
-| :---        |    :----:   |          ---: |
+| Gear        | P           | I              | D            |
+| :---        |    :----:   |         :----: |          ---: |
 | Header      | Title       | Here's this   |
 | Paragraph   | Text        | And more      |
