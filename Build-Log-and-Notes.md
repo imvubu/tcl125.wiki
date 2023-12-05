@@ -1,5 +1,3 @@
-# tcl125
-
 Using Mesa 7i96 board to control a TCL125 lathe.
 
 Mesa board reflashed to reduce number of stepper drivers from 5 to 4,
