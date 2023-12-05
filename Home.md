@@ -1,7 +1,8 @@
 Welcome to the tcl125 wiki!
 
+[General-Notes](https://github.com/imvubu/tcl125/wiki/General-Notes)
 
-
+[Network  Connnectivity](https://github.com/imvubu/tcl125/wiki/Network-%E2%80%90-Connectivity)
 
 [Build-Log-and-Notes](https://github.com/imvubu/tcl125/wiki/Build-Log-and-Notes)
 
