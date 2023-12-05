@@ -9,6 +9,7 @@ You will need to run the script ip.sh this should be run at start up where possi
 
 
 
+
 2.
 To configure the PI to connect to the network xxxxxxx
 
